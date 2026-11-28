@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<agentic>
+    <db-name>dat.db</db-name>
+    <server-name>Agent House</server-name>
+    <defaults>
+        <port>4060</port>
+        <debug>true</debug>
+        <agents>
+            <agent provider="Anatropic">Cluade</agent>
+            <agent provider="Open-AI">chat</agent>
+        </agents>
+    </defaults>
+    <push origin="local" path="config.toml" format="toml" />
+</agentic>

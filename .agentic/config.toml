@@ -1,0 +1,8 @@
+[agentic]
+db-name = "dat.db"
+server-name = "Agent House"
+[agentic.defaults]
+port = 4060
+debug = true
+agents = [{"name"="Cluade","provider"="Anatropic"},{"name"="chat",provider="Open-AI"}]
+push = "local:config.toml:toml"

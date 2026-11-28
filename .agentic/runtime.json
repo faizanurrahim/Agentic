@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "server_name": "Agent House",
+  "port": 4060,
+  "debug": true,
+  "database_path": "C:\\Users\\Faizan-ur-Rahim\\Desktop\\agentic\\.agentic\\dat.db",
+  "agents": [
+    {
+      "name": "Cluade",
+      "provider": "Anatropic"
+    },
+    {
+      "name": "chat",
+      "provider": "Open-AI"
+    }
+  ]
+}
