@@ -1,1 +1,8 @@
 math.py
+.agentic/
+.gitignore
+.nova/
+config.xml
+config.toml
+math.py
+nexa.toml
